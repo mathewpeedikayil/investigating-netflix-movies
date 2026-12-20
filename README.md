@@ -9,7 +9,7 @@ Exploratory data analysis on Netflix movie data for a production company to unco
 - `netflix_titles.csv` – [Netflix Movies and TV Shows](https://www.kaggle.com/datasets/shivamb/netflix-shows) dataset from Kaggle.
 
 ## Files
-- `file_main.ipynb` – main notebook for exploratory data analysis.
+- `main.ipynb` – main notebook for exploratory data analysis.
 
 ## How to Run
 1. Open notebook in VS Code or Jupyter.
