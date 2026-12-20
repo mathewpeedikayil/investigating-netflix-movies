@@ -6,10 +6,10 @@ Exploratory data analysis on Netflix movie data for a production company to unco
 - Filter number of movies less than 90 minutes and released before 1990.
 
 ## Dataset
-- `netflix_titles.csv` – [Netflix Movies and TV Shows](https://www.kaggle.com/datasets/shivamb/netflix-shows) dataset from Kaggle
+- `netflix_titles.csv` – [Netflix Movies and TV Shows](https://www.kaggle.com/datasets/shivamb/netflix-shows) dataset from Kaggle.
 
 ## Files
-- `file_main.ipynb` – main notebook for exploratory data analysis
+- `file_main.ipynb` – main notebook for exploratory data analysis.
 
 ## How to Run
 1. Open notebook in VS Code or Jupyter.
